@@ -1,0 +1,21 @@
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales y caché
+.env
+*.pyc
+__pycache__/
+.venv/
+
+# Dependencias y compilación
+node_modules/
+dist/
+build/
+
+# Configuración de IDEs
+.vscode/
+
+# Archivos de sistema de hosting y despliegue
+cgi-bin/
+.ftpquota
