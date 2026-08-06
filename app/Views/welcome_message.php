@@ -21,7 +21,7 @@ box-sizing: border-box;
 body {
 height: 100vh;
 background-color: black;
-background-image: url("inter_negro-blanco.png"); /* Cambia por la ruta de tu imagen */
+background-image: url("/inter_negro-blanco.png");
 background-repeat: no-repeat;
 background-position: center center;
 background-size: center;
