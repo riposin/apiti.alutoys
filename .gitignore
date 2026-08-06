@@ -151,5 +151,4 @@ app/Views/errors
 app/.htaccess
 app/Common.php
 app/index.html
-public
 env
