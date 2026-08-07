@@ -24,16 +24,28 @@ This a collection of internal tools used by the I.T. area.
 ```
 $ git clone https://github.com/riposin/apiti.alutoys .
 ```
+* Clear the repo to download CI framework and dependencies
+```
+$ rm -r *
+```
+**Note:** The .git directory and .gitignore file must remains otherwise clone again and when removing prevent those ones be deleted.
+
 * Using Composer, download the production CodeIgniter version 4.7.4
 ```
 $ php composer.phar create-project codeigniter4/appstarter:4.7.4 ci --no-dev
 ```
-* Move all the content of ci folder to the repo root and delete ci.
-
-**Note:** This will overwrites the files downloaded when cloning 
+* Install JWT dependency
 ```
-$ mv ci/* ./
-$ rm ci
+$ cd ci
+$ php composer.phar require firebase/php-jwt=7.1.0 --no-update
+$ php composer.phar update firebase/php-jwt=7.1.0 --no-dev
+```
+* Move all the content of ci folder to the repo root and delete ci.
+```
+$ mv * ../
+$ rm .gitignore
+$ cd ..
+$ rmdir ci
 ```
 * Update the repo
 ```
