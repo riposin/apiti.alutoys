@@ -138,11 +138,10 @@ composer.lock
 LICENSE
 phpunit.dist.xml
 spark
-app/Config
-app/Controllers
+app/Config/*
+!app/Config/Routes.php
+app/Controllers/Home.php
 app/Database
-app/Filters
-app/Helpers
 app/Language
 app/Libraries
 app/Models
